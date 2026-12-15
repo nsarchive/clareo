@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="site-base-path" content="">
+  <title>計測の設定（Metaピクセル・コンバージョンAPI・GA4）｜税込16,500円〜｜clareo</title>
+  <meta name="description" content="広告やホームページから、何件売れたか・何件お問い合わせが来たかを数える仕組みを整えます。Metaピクセル、コンバージョンAPI、GA4の設定。山梨県甲府市のクラレオ。税込16,500円〜。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://clareo.yamanashi.jp/service/tracking/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="計測の設定（Metaピクセル・コンバージョンAPI・GA4）｜税込16,500円〜｜clareo">
+  <meta property="og:description" content="広告やホームページから、何件売れたか・何件お問い合わせが来たかを数える仕組みを整えます。Metaピクセル、コンバージョンAPI、GA4の設定。山梨県甲府市のクラレオ。税込16,500円〜。">
+  <meta property="og:url" content="https://clareo.yamanashi.jp/service/tracking/">
+  <meta property="og:image" content="https://clareo.yamanashi.jp/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#07172f">
+  <link rel="icon" href="/assets/clareo-c-monogram-240.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css?v=20261107">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"クラレオ","alternateName":"clareo","url":"https://clareo.yamanashi.jp/","logo":"https://clareo.yamanashi.jp/assets/clareo-mark.png","image":"https://clareo.yamanashi.jp/assets/og-image.png","email":"clareo.jp@gmail.com","description":"山梨県甲府市を拠点にしたホームページ制作の事業です。LP・ECサイト制作、SNS・広告の運用、デザイン制作、業務改善・AI活用もお手伝いします。","areaServed":["山梨県","日本"],"address":{"@type":"PostalAddress","addressLocality":"甲府市","addressRegion":"山梨県","addressCountry":"JP"},"sameAs":["https://www.instagram.com/clareo.jp/"],"priceRange":"¥¥"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://clareo.yamanashi.jp/"},{"@type":"ListItem","position":2,"name":"サービス","item":"https://clareo.yamanashi.jp/service/"},{"@type":"ListItem","position":3,"name":"計測の設定","item":"https://clareo.yamanashi.jp/service/tracking/"}]}</script>
+  <!-- Googleアナリティクス（GA4） -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4CD9BZFEF5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4CD9BZFEF5');
+    // 電話・LINEボタンが押された回数を数える（GA4のイベント tel_click／line_click）
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href^="tel:"], a[href*="lin.ee"], a[href*="line.me"]');
+      if (a) gtag('event', a.href.startsWith('tel:') ? 'tel_click' : 'line_click', { link_url: a.href });
+    });
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="クラレオ トップ">
+  <span class="brand-mark" aria-hidden="true"><img src="/assets/clareo-c-monogram-240.png" alt=""></span>
+  <span class="brand-copy"><span class="brand-name">clareo</span><span class="brand-tag">山梨のホームページ制作</span></span></a>
+      <nav class="global-nav" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/about/" data-nav-path="/about/">クラレオについて</a></li><li><a class="nav-link" href="/service/" data-nav-path="/service/">サービス</a></li><li><a class="nav-link" href="/works/" data-nav-path="/works/">制作実績</a></li><li><a class="nav-link" href="/price/" data-nav-path="/price/">料金</a></li><li><a class="nav-link" href="/flow/" data-nav-path="/flow/">ご依頼の流れ</a></li><li><a class="nav-link" href="/faq/" data-nav-path="/faq/">よくある質問</a></li>
+        </ul>
+      </nav>
+      <a class="header-cta" href="/contact/">お問い合わせ</a>
+      <button class="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false"><span></span></button>
+    </div>
+  </header>
+  
+  
+  <div class="page-hero">
+    <div class="container">
+      <p class="page-kicker">Clareo / Tracking setup</p>
+      <h1 class="">計測の設定</h1>
+      <p>広告やホームページから、何件売れたか・何件お問い合わせが来たかを数える仕組みを整えます。</p>
+    </div>
+  </div>
+  
+  <nav class="breadcrumbs" aria-label="パンくずリスト"><div class="container"><ol>
+    <li><a href="/">ホーム</a></li><li aria-hidden="true">/</li>
+    <li><a href="/service/">サービス</a></li><li aria-hidden="true">/</li>
+    <li aria-current="page">計測の設定</li>
+  </ol></div></nav>
+  <main id="main" class="section"><div class="container content-layout">
+    <aside class="toc"><p class="toc-title">このページの内容</p><ul><li><a href="#intro">このサービスについて ↓</a></li><li><a href="#fit">こんなときに ↓</a></li><li><a href="#price">料金と期間 ↓</a></li><li><a href="#included">お渡しするもの ↓</a></li><li><a href="#prepare">ご用意いただくもの ↓</a></li><li><a href="#steps">進め方 ↓</a></li><li><a href="#qa">よくある質問 ↓</a></li><li><a href="#after">設定したあと ↓</a></li></ul></aside>
+    <article class="article">
+    <section class="article-section" id="intro"><p class="section-index">01</p><h2>このサービスについて</h2><p>広告を出しても、そこから何件売れたかが分からないと、続けるか・やめるかを決められません。このサービスでは、広告やホームページから来た人が「買った」「お問い合わせした」「LINEや電話のボタンを押した」ことを数えられるように、設定を整えます。</p><p>使うのは、次の3つです。</p><table class="price-table"><tbody><tr><th>GA4<br><small>Googleアナリティクス</small></th><td>ホームページに何人来て、どのページを見て、何人がお問い合わせ・購入したかを数える、Googleの無料の道具です。</td></tr><tr><th>Metaピクセル</th><td>InstagramやFacebookの広告を見た人が、ホームページで買ったか・申し込んだかを、Metaに知らせる仕組みです。広告が「買ってくれそうな人」を探すときの手がかりにもなります。</td></tr><tr><th>コンバージョンAPI</th><td>ピクセルだけだと、ブラウザの設定などで数え漏れが出ることがあります。その分を、ホームページ側から直接Metaに知らせて補う仕組みです。</td></tr></tbody></table></section>
+    <section class="article-section" id="fit"><p class="section-index">02</p><h2>こんなときに</h2><ul class="plain-list"><li>広告を出しているが、何件売れたか分からない</li><li>広告の管理画面と、実際の注文数が合わない</li><li>ホームページに何人来ているか見たことがない</li><li>お問い合わせや、LINE・電話のボタンを押した人がどこから来たか知りたい</li><li>これから広告を始めるので、最初に数える準備をしておきたい</li></ul></section>
+    <section class="article-section" id="price"><p class="section-index">03</p><h2>料金と期間</h2><table class="price-table"><tbody><tr><th>GA4の設定</th><td>税込16,500円〜<br><small>GA4の設置、お問い合わせ・電話・LINEボタン・購入の計測、Search Console（Googleの検索でどう見られているかを調べる道具）の登録、自分たちの閲覧を数字から外す設定、見方のご説明</small></td></tr><tr><th>Meta広告の計測セット</th><td>税込33,000円〜<br><small>上のGA4の設定に加えて、Metaピクセルの設置、購入・お問い合わせなどの計測、ホームページの持ち主であることをMetaに知らせる手続き、広告の管理画面で数えられているかの確認</small></td></tr><tr><th>しっかり計測セット</th><td>税込55,000円〜<br><small>上の内容に加えて、コンバージョンAPIの設定、同じ注文を2回数えないための設定、数日間の動作確認</small></td></tr></tbody></table><p>クラレオでホームページを作った方は、GA4の設定は制作の料金に入っています。</p><p>目安：1〜2週間。Google広告・TikTok広告・LINE広告の計測も追加できます。お見積もりでご案内します。</p><p class="notice"><strong>ホームページの作りによって変わります：</strong>ShopifyやWordPressなど、使っているサービスによって設定の方法と手間が変わります。無料ヒアリングで今のホームページを拝見してから、正式な金額をお伝えします。</p><p>正式な金額と作業範囲は、無料ヒアリングのあとに書面でお送りします。内容をご覧になってからお断りいただいても、費用はかかりません。</p></section>
+    <section class="article-section" id="included"><p class="section-index">04</p><h2>お渡しするもの</h2><ul class="plain-list"><li>何を・どこで数えているかの一覧表</li><li>数字の見方を説明した録画</li><li>設定が正しく動いているかの確認結果</li></ul></section>
+    <section class="article-section" id="prepare"><p class="section-index">05</p><h2>ご用意いただくもの</h2><ul class="plain-list"><li>Googleアカウント・Metaのビジネスアカウントへの招待（持ち主はお客様のまま）</li><li>ホームページの管理画面に入れる担当者の招待</li><li>「何を数えたいか」のご希望（購入、お問い合わせ、LINE・電話のボタンなど）</li></ul><p>アカウントがまだない場合は、作り方からご案内します。パスワードをお送りいただく必要はありません。</p></section>
+    <section class="article-section" id="steps"><p class="section-index">06</p><h2>進め方</h2><ul class="plain-list"><li><strong>お問い合わせ：</strong>LINE、Instagram、メールから。「広告から何件売れたか知りたい」の一言だけでも大丈夫です。</li><li><strong>無料ヒアリング：</strong>今のホームページ・広告と、数えたいことを伺います。</li><li><strong>お見積もり・ご契約：</strong>金額、やること、やらないことを書面でお送りします。</li><li><strong>設定・確認：</strong>設定したあと、実際に数えられているかをテストしてからお渡しします。</li></ul><p><a href="/flow/">ご依頼の流れを詳しく見る</a></p></section>
+    <section class="article-section" id="qa"><p class="section-index">07</p><h2>よくある質問</h2><ul class="plain-list"><li><strong>毎月かかる費用はありますか？</strong>GA4とMetaピクセルは無料です。コンバージョンAPIは、ホームページの作りによって、つなぐためのアプリやサーバーの月額がかかることがあります。かかる場合は、ご契約前に金額をお伝えします。</li><li><strong>プライバシーポリシーは変える必要がありますか？</strong>アクセスの情報を広告に使う場合、プライバシーポリシーへの記載が必要になることがあります。何を数えているかの一覧をお渡ししますので、記載の内容はお客様でご確認ください。</li><li><strong>クラレオに広告の運用も頼まないといけませんか？</strong>いいえ。設定だけのご依頼もお受けします。ご自分で、またはほかの会社で広告を運用している方もどうぞ。</li></ul></section>
+    <section class="article-section" id="after"><p class="section-index">08</p><h2>設定したあと</h2><p>数えられるようになったら、次は数字を見て広告を直していく段階です。<a href="/service/sns-ads/">広告の運用</a>も、必要なときにご相談ください。</p><div class="button-row"><a class="button button-dark" href="/contact/">無料で相談する</a><a class="button button-outline" href="/price/">料金を見る</a></div></section></article>
+  </div></main>
+  
+  <section class="cta-band" aria-labelledby="cta-band-title">
+    <div class="container">
+      <div class="cta-card">
+        <p class="cta-kicker"><span>ホームページ・SNS・広告のことでお悩みの方へ</span></p>
+        <h2 id="cta-band-title">無料診断を受け付けています</h2>
+        <p class="cta-lead">ホームページ・Instagram・広告を見て、良いところと直せそうなところを1枚にまとめ、LINEでお送りします。相談とお見積もりも無料です。</p>
+        <div class="cta-actions">
+          <div class="cta-action"><p class="cta-note">＼ 一言だけでも大丈夫 ／</p><a class="button button-outline" href="https://line.me/R/ti/p/@870gheuy" target="_blank" rel="noopener">無料で相談してみる</a></div>
+          <div class="cta-action"><p class="cta-note">＼ 毎月3件まで・5営業日以内にお届け ／</p><a class="button button-dark" href="/diagnosis/">無料診断を受けてみる</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="クラレオ トップ">
+  <span class="brand-mark" aria-hidden="true"><img src="/assets/clareo-c-monogram-240.png" alt=""></span>
+  <span class="brand-copy"><span class="brand-name">clareo</span><span class="brand-tag">山梨のホームページ制作</span></span></a>
+          <p class="footer-copy">ホームページ制作を入口に、発信・広告・仕事の効率化まで。山梨を拠点に、ご相談内容に合わせてお手伝いします。</p>
+        </div>
+        <div>
+          <p class="footer-title">SERVICES</p>
+          <ul class="footer-links"><li><a href="/service/website/">ホームページ制作</a></li><li><a href="/service/lp/">LP制作</a></li><li><a href="/service/ec/">ECサイト制作</a></li><li><a href="/service/sns-ads/">SNS・広告の運用</a></li><li><a href="/service/ai/">業務改善・AI活用</a></li><li><a href="/service/design/">デザイン制作</a></li><li><a href="/service/video/">リール・ショート動画</a></li><li><a href="/service/tracking/">計測の設定</a></li><li><a href="/service/line/">LINE公式アカウントの構築</a></li><li><a href="/service/global/">海外販売・越境EC</a></li></ul>
+        </div>
+        <div>
+          <p class="footer-title">INFORMATION</p>
+          <ul class="footer-links">
+            <li><a href="/about/">クラレオについて</a></li>
+            <li><a href="/works/">制作実績</a></li>
+            <li><a href="/price/">料金</a></li>
+            <li><a href="/flow/">ご依頼の流れ</a></li>
+            <li><a href="/faq/">よくある質問</a></li>
+            <li><a href="/column/">コラム</a></li>
+            <li><a href="/news/">お知らせ</a></li>
+            <li><a href="/diagnosis/">無料診断</a></li>
+            <li><a href="/contact/">お問い合わせ</a></li>
+            <li><a href="/privacy/">プライバシーポリシー</a></li>
+            <li><a href="/legal/">特定商取引法に基づく表記</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© clareo</span><span>山梨県甲府市を拠点に対応</span></div>
+    </div>
+  </footer>
+  <a class="mobile-contact" href="https://line.me/R/ti/p/@870gheuy" target="_blank" rel="noopener">LINEで無料相談する ↗</a>
+  <script src="/app.js" defer></script>
+</body>
+</html>
